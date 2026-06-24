@@ -34,3 +34,9 @@ stats.html
 /blob-report/
 /playwright/.cache/
 playwright-report
+
+# OCR source files (large; not needed in deployed repo)
+/WaiYanChu7xia/
+
+# Crash dumps
+*.stackdump

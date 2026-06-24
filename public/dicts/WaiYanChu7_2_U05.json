@@ -1,0 +1,362 @@
+[
+  {
+    "name": "plateau",
+    "usphone": "ˈplætəu",
+    "ukphone": "ˈplætəu",
+    "trans": [
+      "n. 高原"
+    ]
+  },
+  {
+    "name": "most",
+    "usphone": "məʊst",
+    "ukphone": "məʊst",
+    "trans": [
+      "adv. 最"
+    ]
+  },
+  {
+    "name": "cloud",
+    "usphone": "klaʊd",
+    "ukphone": "klaʊd",
+    "trans": [
+      "n. 云"
+    ]
+  },
+  {
+    "name": "soft",
+    "usphone": "səft",
+    "ukphone": "səft",
+    "trans": [
+      "adj. 柔软的"
+    ]
+  },
+  {
+    "name": "brightly",
+    "usphone": "ˈbraɪtli",
+    "ukphone": "ˈbraɪtli",
+    "trans": [
+      "adv. 明亮地"
+    ]
+  },
+  {
+    "name": "sky",
+    "usphone": "skai",
+    "ukphone": "skai",
+    "trans": [
+      "n. 天，天空"
+    ]
+  },
+  {
+    "name": "calm",
+    "usphone": "kɑːm",
+    "ukphone": "kɑːm",
+    "trans": [
+      "adj. 镇静的，沉着的；心平气和的"
+    ]
+  },
+  {
+    "name": "above",
+    "usphone": "əˈbʌv",
+    "ukphone": "əˈbʌv",
+    "trans": [
+      "prep. 在(……)上方"
+    ]
+  },
+  {
+    "name": "express",
+    "usphone": "ɪkˈspres",
+    "ukphone": "ɪkˈspres",
+    "trans": [
+      "v. 表达；表示；表现"
+    ]
+  },
+  {
+    "name": "grassland",
+    "usphone": "ˈɡrɑːslænd",
+    "ukphone": "ˈɡrɑːslænd",
+    "trans": [
+      "n. 草原"
+    ]
+  },
+  {
+    "name": "field",
+    "usphone": "fiːld",
+    "ukphone": "fiːld",
+    "trans": [
+      "n. 田地，田野"
+    ]
+  },
+  {
+    "name": "than",
+    "usphone": "ðæn",
+    "ukphone": "ðæn",
+    "trans": [
+      "prep. 比"
+    ]
+  },
+  {
+    "name": "few",
+    "usphone": "fjuː",
+    "ukphone": "fjuː",
+    "trans": [
+      "adj. 很少，不多"
+    ]
+  },
+  {
+    "name": "restaurant",
+    "usphone": "ˈrestərɒnt",
+    "ukphone": "ˈrestərɒnt",
+    "trans": [
+      "n. 饭店，餐馆"
+    ]
+  },
+  {
+    "name": "present",
+    "usphone": "'prezənt",
+    "ukphone": "'prezənt",
+    "trans": [
+      "n. 礼物，赠品"
+    ]
+  },
+  {
+    "name": "better",
+    "usphone": "'betə",
+    "ukphone": "'betə",
+    "trans": [
+      "adj. 更好的，较好的"
+    ]
+  },
+  {
+    "name": "proud",
+    "usphone": "praud",
+    "ukphone": "praud",
+    "trans": [
+      "adj. 自豪的，得意的"
+    ]
+  },
+  {
+    "name": "diary",
+    "usphone": "'daɪəri",
+    "ukphone": "'daɪəri",
+    "trans": [
+      "n. 日记，日志"
+    ]
+  },
+  {
+    "name": "describe",
+    "usphone": "drɪ'skraɪb",
+    "ukphone": "drɪ'skraɪb",
+    "trans": [
+      "v. 描述，描写"
+    ]
+  },
+  {
+    "name": "tide",
+    "usphone": "taɪd",
+    "ukphone": "taɪd",
+    "trans": [
+      "n. 海潮，潮汐"
+    ]
+  },
+  {
+    "name": "metre",
+    "usphone": "'miːtə",
+    "ukphone": "'miːtə",
+    "trans": [
+      "n. 米，公尺"
+    ]
+  },
+  {
+    "name": "exhibition",
+    "usphone": "ˌeksəˈbɪʃən",
+    "ukphone": "ˌeksəˈbɪʃən",
+    "trans": [
+      "n. 展览（会）"
+    ]
+  },
+  {
+    "name": "lungfish",
+    "usphone": "'lʌŋfɪʃ",
+    "ukphone": "'lʌŋfɪʃ",
+    "trans": [
+      "n. 肺鱼"
+    ]
+  },
+  {
+    "name": "lung",
+    "usphone": "lʌŋ",
+    "ukphone": "lʌŋ",
+    "trans": [
+      "n. 肺"
+    ]
+  },
+  {
+    "name": "scientist",
+    "usphone": "'saɪəntɪst",
+    "ukphone": "'saɪəntɪst",
+    "trans": [
+      "n. 科学家"
+    ]
+  },
+  {
+    "name": "develop",
+    "usphone": "drɪ'veləp",
+    "ukphone": "drɪ'veləp",
+    "trans": [
+      "v. （使）成长， （使）发展"
+    ]
+  },
+  {
+    "name": "land",
+    "usphone": "lænd",
+    "ukphone": "lænd",
+    "trans": [
+      "n. 陆地"
+    ]
+  },
+  {
+    "name": "aloud",
+    "usphone": "ə'laʊd",
+    "ukphone": "ə'laʊd",
+    "trans": [
+      "adv. 出声地"
+    ]
+  },
+  {
+    "name": "die",
+    "usphone": "daɪ",
+    "ukphone": "daɪ",
+    "trans": [
+      "v. 消失，不复存在"
+    ]
+  },
+  {
+    "name": "salty",
+    "usphone": "'sɔːlti",
+    "ukphone": "'sɔːlti",
+    "trans": [
+      "adj. 咸的，含盐的"
+    ]
+  },
+  {
+    "name": "lie",
+    "usphone": "laɪ",
+    "ukphone": "laɪ",
+    "trans": [
+      "v. 躺，平卧"
+    ]
+  },
+  {
+    "name": "surface",
+    "usphone": "'sɜːfɪs",
+    "ukphone": "'sɜːfɪs",
+    "trans": [
+      "n. 表面，面"
+    ]
+  },
+  {
+    "name": "flow",
+    "usphone": "fləʊ",
+    "ukphone": "fləʊ",
+    "trans": [
+      "v. 流，流动"
+    ]
+  },
+  {
+    "name": "level",
+    "usphone": "'levəl",
+    "ukphone": "'levəl",
+    "trans": [
+      "n. 水平高度；相对高度"
+    ]
+  },
+  {
+    "name": "less",
+    "usphone": "les",
+    "ukphone": "les",
+    "trans": [
+      "det. 不那么多，更（较）少"
+    ]
+  },
+  {
+    "name": "suggest",
+    "usphone": "sə'dʒest",
+    "ukphone": "sə'dʒest",
+    "trans": [
+      "v. 暗示，暗指"
+    ]
+  },
+  {
+    "name": "such as",
+    "usphone": "",
+    "ukphone": "",
+    "trans": [
+      "像，诸如，例如"
+    ]
+  },
+  {
+    "name": "snake",
+    "usphone": "sneɪk",
+    "ukphone": "sneɪk",
+    "trans": [
+      "n. 蛇"
+    ]
+  },
+  {
+    "name": "only",
+    "usphone": "'əʊnli",
+    "ukphone": "'əʊnli",
+    "trans": [
+      "adj. 唯一的，仅有的"
+    ]
+  },
+  {
+    "name": "however",
+    "usphone": "haʊˈevər",
+    "ukphone": "haʊˈevər",
+    "trans": [
+      "adv. 然而，不过， 但是"
+    ]
+  },
+  {
+    "name": "wood",
+    "usphone": "wʊd",
+    "ukphone": "wʊd",
+    "trans": [
+      "n. 木头；木材，木料"
+    ]
+  },
+  {
+    "name": "disappear",
+    "usphone": "ˌdɪsəˈpɪə",
+    "ukphone": "ˌdɪsəˈpɪə",
+    "trans": [
+      "v. 消失，不见"
+    ]
+  },
+  {
+    "name": "if",
+    "usphone": "ɪf",
+    "ukphone": "ɪf",
+    "trans": [
+      "conj. 假若，要是，如果"
+    ]
+  },
+  {
+    "name": "glacier",
+    "usphone": "ˈglæsiə",
+    "ukphone": "ˈglæsiə",
+    "trans": [
+      "n. 冰川"
+    ]
+  },
+  {
+    "name": "climate",
+    "usphone": "ˈklaɪmət",
+    "ukphone": "ˈklaɪmət",
+    "trans": [
+      "n. 气候"
+    ]
+  }
+]

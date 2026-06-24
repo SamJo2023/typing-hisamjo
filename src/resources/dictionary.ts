@@ -1,6 +1,76 @@
 import type { Dictionary, DictionaryResource } from '@/typings/index'
 import { calcChapterCount } from '@/utils'
 
+// 自定义词库（用户自行添加的课本词库，置顶显示）
+const myDictionaries: DictionaryResource[] = [
+  {
+    id: 'waiyan7-2-u01',
+    name: '外研七下 Unit 1',
+    description: '外研版七年级下册 Unit 1',
+    category: '我的词库',
+    tags: ['外研版', '自定义'],
+    url: '/dicts/WaiYanChu7_2_U01.json',
+    length: 46,
+    language: 'en',
+    languageCategory: 'en',
+  },
+  {
+    id: 'waiyan7-2-u02',
+    name: '外研七下 Unit 2',
+    description: '外研版七年级下册 Unit 2',
+    category: '我的词库',
+    tags: ['外研版', '自定义'],
+    url: '/dicts/WaiYanChu7_2_U02.json',
+    length: 49,
+    language: 'en',
+    languageCategory: 'en',
+  },
+  {
+    id: 'waiyan7-2-u03',
+    name: '外研七下 Unit 3',
+    description: '外研版七年级下册 Unit 3',
+    category: '我的词库',
+    tags: ['外研版', '自定义'],
+    url: '/dicts/WaiYanChu7_2_U03.json',
+    length: 49,
+    language: 'en',
+    languageCategory: 'en',
+  },
+  {
+    id: 'waiyan7-2-u04',
+    name: '外研七下 Unit 4',
+    description: '外研版七年级下册 Unit 4',
+    category: '我的词库',
+    tags: ['外研版', '自定义'],
+    url: '/dicts/WaiYanChu7_2_U04.json',
+    length: 50,
+    language: 'en',
+    languageCategory: 'en',
+  },
+  {
+    id: 'waiyan7-2-u05',
+    name: '外研七下 Unit 5',
+    description: '外研版七年级下册 Unit 5',
+    category: '我的词库',
+    tags: ['外研版', '自定义'],
+    url: '/dicts/WaiYanChu7_2_U05.json',
+    length: 45,
+    language: 'en',
+    languageCategory: 'en',
+  },
+  {
+    id: 'waiyan7-2-u06',
+    name: '外研七下 Unit 6',
+    description: '外研版七年级下册 Unit 6',
+    category: '我的词库',
+    tags: ['外研版', '自定义'],
+    url: '/dicts/WaiYanChu7_2_U06.json',
+    length: 51,
+    language: 'en',
+    languageCategory: 'en',
+  },
+]
+
 // 中国考试
 const chinaExam: DictionaryResource[] = [
   {
@@ -187,6 +257,17 @@ const chinaExam: DictionaryResource[] = [
     tags: ['考研'],
     url: '/dicts/kaoyanshanguo2025.json',
     length: 2257,
+    language: 'en',
+    languageCategory: 'en',
+  },
+  {
+    id: 'personal',
+    name: '个人词库',
+    description: '我的个人词库',
+    category: '个人',
+    tags: ['自定义'],
+    url: '/dicts/personal_dict.json',
+    length: 106,
     language: 'en',
     languageCategory: 'en',
   },
@@ -4105,6 +4186,7 @@ const indonesianDicts: DictionaryResource[] = [
  * Why arrays? Because it keeps the order across browsers.
  */
 export const dictionaryResources: DictionaryResource[] = [
+  ...myDictionaries,
   ...chinaExam,
   ...internationalExam,
   ...childrenEnglish,

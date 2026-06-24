@@ -1,0 +1,638 @@
+[
+    {
+        "name": "mysterious",
+        "trans": [
+            "adj. 神秘的; 难以理解的; 诡秘的<br>副 词:   mysteriously <br>"
+        ]
+    },
+    {
+        "name": "communal",
+        "trans": [
+            "adj. 公共的；公社的<br>名 词:   communality <br>副 词:   communally <br>"
+        ]
+    },
+    {
+        "name": "abide",
+        "trans": [
+            "vt. 容忍, 忍受; 等候; vi. 逗留, 居住<br>时 态:   abode  , abided abiding, abides  <br>"
+        ]
+    },
+    {
+        "name": "ringlet",
+        "trans": [
+            "n. 小圈；长卷发<br>形容词:   ringleted <br>"
+        ]
+    },
+    {
+        "name": "tricky",
+        "trans": [
+            "adj. 机警的；狡猾的<br>比较级:   trickier, trickiest  <br>副 词:   trickily <br>名 词:   trickiness <br>"
+        ]
+    },
+    {
+        "name": "ordeal",
+        "trans": [
+            "n. 痛苦的经验；严酷的考验；折磨"
+        ]
+    },
+    {
+        "name": "worthwhile",
+        "trans": [
+            "adj. 值得的, 值钱的, 有价值的"
+        ]
+    },
+    {
+        "name": "cruelty",
+        "trans": [
+            "n. 残酷；残酷的行为；残忍"
+        ]
+    },
+    {
+        "name": "blonde",
+        "trans": [
+            "adj. 亚麻色的；白皙的；白肤金发碧眼的; n. 白肤金发碧眼的女人<br>"
+        ]
+    },
+    {
+        "name": "twinkle",
+        "trans": [
+            "vi. 闪烁; 闪闪发光; 闪亮; 轻快地移动; vt. 使闪烁；使闪耀; 闪闪发出; 使闪亮; 使轻快地移动; n. 闪光；闪烁; 闪亮; 轻快移动; 瞬间，一刹那<br>时 态:   twi..."
+        ]
+    },
+    {
+        "name": "definitive",
+        "trans": [
+            "adj. 决定性的, 明确的, 权威性的, 不能或不必改变的副 词:   definitively <br>"
+        ]
+    },
+    {
+        "name": "consideration",
+        "trans": [
+            "n. 体贴，关心; 考虑；要考虑的事; 报酬，补偿费"
+        ]
+    },
+    {
+        "name": "deserve",
+        "trans": [
+            "vi. 应受，应得; vt. 应受，应得<br><br>时 态:   deserved, deserving, deserves  <br>"
+        ]
+    },
+    {
+        "name": "sensitive",
+        "trans": [
+            "adj. 易受伤害的，易损坏的；易受影响的；敏感的; 易生气的；感情容易冲动的；神经质的; 〈褒〉有细腻感情的；同情理解的; 灵敏的; 需要小心处理的，敏感的，微妙的<br>副 词:   sen..."
+        ]
+    },
+    {
+        "name": "banter",
+        "trans": [
+            "n. 玩笑；逗乐; vi. 开玩笑；说笑；逗乐; vt. 取笑，逗弄<br>时 态:   bantered，bantering，banters  <br>副 词:   banteringly <br>"
+        ]
+    },
+    {
+        "name": "sparkling",
+        "trans": [
+            "adj. 闪耀的；发火花的; 极好的；辉煌的; 起泡的; 活泼机智的; adv. 起泡地; 活泼机智地"
+        ]
+    },
+    {
+        "name": "jail",
+        "trans": [
+            "n. 监狱；监牢；拘留所; vt. 监禁；下狱<br><br>时 态:   jailed, jailing, jails  <br>"
+        ]
+    },
+    {
+        "name": "beverage",
+        "trans": [
+            "n. 饮料"
+        ]
+    },
+    {
+        "name": "whim",
+        "trans": [
+            "n. 一时的兴致, 突然的念头, 突发奇想, 异想天开"
+        ]
+    },
+    {
+        "name": "reality",
+        "trans": [
+            "n. 现实；真实；实际"
+        ]
+    },
+    {
+        "name": "involved",
+        "trans": [
+            "adj. 卷入的；有关的；复杂的; v. 涉及；使参与；包含<br>"
+        ]
+    },
+    {
+        "name": "mortal",
+        "trans": [
+            "adj. 不能永生的; 终将死亡的; 导致死亡的; 致命的; 非常危急的; 至死方休的; 不共戴天的; n. 人; 凡人; 普通人<br><br>副 词:   mortally <br>"
+        ]
+    },
+    {
+        "name": "frizzy",
+        "trans": [
+            "adj. 卷曲的比较级:   frizzier, frizziest  <br>"
+        ]
+    },
+    {
+        "name": "apparently",
+        "trans": [
+            "adv. 显然地; 表面上,似乎"
+        ]
+    },
+    {
+        "name": "naughty",
+        "trans": [
+            "adj. 顽皮的；不听话的比较级:   naughtier，naughtiest  <br>副 词:   naughtily <br>"
+        ]
+    },
+    {
+        "name": "sloshed",
+        "trans": [
+            "adj. 喝醉的；醉的; v. 搅动；痛饮；艰难行进；发出溅水声<br>"
+        ]
+    },
+    {
+        "name": "lamb",
+        "trans": [
+            "n. 羔羊, 小羊; 羔羊肉; 像羔羊般柔顺的人<br><br>Lamb拉姆时 态:   lambed, lambing, lambs  <br>"
+        ]
+    },
+    {
+        "name": "inedible",
+        "trans": [
+            "adj. 不能吃的<br>名 词:   inedibility <br>"
+        ]
+    },
+    {
+        "name": "incident",
+        "trans": [
+            "n. 事件，事变；插曲; adj. 易发生的，伴随而来的；附带的；入射的<br>"
+        ]
+    },
+    {
+        "name": "minuscule",
+        "trans": [
+            "n. 小写字；草写小字; adj. 用草写小字写的；极小的<br><br>形容词:   minuscular <br>"
+        ]
+    },
+    {
+        "name": "disaster",
+        "trans": [
+            "n. 不幸；灾难，灾祸"
+        ]
+    },
+    {
+        "name": "casually",
+        "trans": [
+            "adv. 偶然地;无意地; 未经考虑地；漫不经心地; 若无其事地"
+        ]
+    },
+    {
+        "name": "Indiana",
+        "trans": [
+            "n. 印第安纳州"
+        ]
+    },
+    {
+        "name": "fancied",
+        "trans": [
+            "adj. 空想的,虚构的,被特别爱好的"
+        ]
+    },
+    {
+        "name": "await",
+        "trans": [
+            "vt. 等候，等待；期待<br>时 态:   awaited, awaiting, awaits  <br>"
+        ]
+    },
+    {
+        "name": "guilty",
+        "trans": [
+            "adj. 有罪的；内疚的<br>比较级:   guiltier, guiltiest  <br>副 词:   guiltily <br>名 词:   guiltiness <br>"
+        ]
+    },
+    {
+        "name": "magnificent",
+        "trans": [
+            "adj. 壮丽的, 伟大的, 华丽的, 高贵的副 词:   magnificently <br>"
+        ]
+    },
+    {
+        "name": "thrilling",
+        "trans": [
+            "adj. 令人兴奋的;毛骨悚然的; 颤动的;震颤的; 刺骨的"
+        ]
+    },
+    {
+        "name": "plot",
+        "trans": [
+            "n. 故事情节; 计划，密谋; 小块地皮; vt. 把…分成小块；划分; 绘制；标出; vt. & vi. 密谋<br>时 态:   plotted，plotting，plots  <br>"
+        ]
+    },
+    {
+        "name": "nuclear",
+        "trans": [
+            "adj. 原子能的；中心的；细胞核的；原子核的"
+        ]
+    },
+    {
+        "name": "radar",
+        "trans": [
+            "n. 雷达，无线电探测器"
+        ]
+    },
+    {
+        "name": "gripping",
+        "trans": [
+            "adj. 引人注意的；令人全神贯注的；扣人心弦的; v. 握紧；扣人心弦<br>"
+        ]
+    },
+    {
+        "name": "irritating",
+        "trans": [
+            "adj. 气人的, 使人不愉快的; 起刺激作用的"
+        ]
+    },
+    {
+        "name": "fierce",
+        "trans": [
+            "adj. 凶猛的；暴躁的；猛烈的<br>比较级:   fiercer, fiercest  <br>副 词:   fiercely <br>名 词:   fierceness <br>"
+        ]
+    },
+    {
+        "name": "clauses",
+        "trans": [
+            "n. 子句；条款"
+        ]
+    },
+    {
+        "name": "lick",
+        "trans": [
+            "vt. 舔；卷过；鞭打; vi. 舔；轻轻拍打; n. 舔；打；少许<br><br>时 态:   licked, licking, licks  <br>名 词:   licker <br>"
+        ]
+    },
+    {
+        "name": "circumstance",
+        "trans": [
+            "n. 条件；环境；状况; 境况；境遇；经济状况; 命运；客观环境; v. 使处于某种特定的情况之下<br><br>时 态:   circumstanced, circumstancing, circ..."
+        ]
+    },
+    {
+        "name": "interfere",
+        "trans": [
+            "vi. 干预；调停; 妨碍<br>时 态:   interfered，interfering，interferes  <br>"
+        ]
+    },
+    {
+        "name": "grip",
+        "trans": [
+            "n. 紧握，抓牢; 掌握，控制; 理解力，控制力; 握法，手法; 发夹；把手; vt. & vi. 紧握，抓紧; 吸引，引起<br>时 态:   gripped，gripping，grips  ..."
+        ]
+    },
+    {
+        "name": "thrilled",
+        "trans": [
+            "adj. 非常兴奋的；极为激动的; v. 震颤；激动<br>"
+        ]
+    },
+    {
+        "name": "odd",
+        "trans": [
+            "adj. 奇怪的；古怪的; 单的; 奇数的; 临时的; 余下的；零头的<br>比较级:   odder，oddest  <br>副 词:   oddly <br>名 词:   oddness <br>"
+        ]
+    },
+    {
+        "name": "fuss",
+        "trans": [
+            "vi. 小题大作；忙乱；焦燥；焦急；无事自扰; n. 大惊小怪，大惊小怪的人；小题大作；忙乱; vt. 使烦恼，使烦忧<br><br>时 态:   fussed, fussing, fusses  <br>"
+        ]
+    },
+    {
+        "name": "starve",
+        "trans": [
+            "vt. & vi. 挨饿, 饥饿时 态:   starved, starving, starves  <br>"
+        ]
+    },
+    {
+        "name": "perspective",
+        "trans": [
+            "n. 远景，景; 前途；希望; 透视; 透视图; 观点，想法<br>副 词:   perspectively <br>"
+        ]
+    },
+    {
+        "name": "dealt",
+        "trans": [
+            "v. 处理"
+        ]
+    },
+    {
+        "name": "bin",
+        "trans": [
+            "n. 大储藏箱; 宽口箱<br>时 态:   binned, binning, bins  <br>"
+        ]
+    },
+    {
+        "name": "regret",
+        "trans": [
+            "n. 遗憾；抱歉；悲叹; vt. 后悔；哀悼；惋惜; vi. 感到抱歉；感到后悔<br><br>时 态:   regretted, regretting, regrets  <br>"
+        ]
+    },
+    {
+        "name": "pub",
+        "trans": [
+            "n. 酒馆；客栈"
+        ]
+    },
+    {
+        "name": "emerging",
+        "trans": [
+            "adj. 新兴的；出现的；形成的; v. 形成；浮现；由…中脱出；显露<br>"
+        ]
+    },
+    {
+        "name": "crap",
+        "trans": [
+            "n. 废话；废物；屎；拉屎; vi. 掷骰子；拉屎<br><br>时 态:   crapped, crapping, craps  <br>"
+        ]
+    },
+    {
+        "name": "stockbroker",
+        "trans": [
+            "n. 股票经纪人名 词:   stockbrokerage <br>"
+        ]
+    },
+    {
+        "name": "restaurateur",
+        "trans": [
+            "n. 饭店主人；餐馆老板"
+        ]
+    },
+    {
+        "name": "engaged",
+        "trans": [
+            "adj. 使用中的，忙碌的; v. 约定；保证；同…订婚<br>"
+        ]
+    },
+    {
+        "name": "bloke",
+        "trans": [
+            "n. 家伙；小子"
+        ]
+    },
+    {
+        "name": "swear",
+        "trans": [
+            "vt. 发誓；咒骂; vi. 诅咒；发誓，宣誓; n. 宣誓；诅咒<br><br>时 态:   swore  sworn  swearing, swears  <br>名 词:   swearer <br>"
+        ]
+    },
+    {
+        "name": "groovy",
+        "trans": [
+            "adj. 吸引人的, 绝妙的比较级:   groovier, grooviest   <br>"
+        ]
+    },
+    {
+        "name": "understatement",
+        "trans": [
+            "n. 有节制的陈述或表达;少说;少报; 重事轻说;轻描淡写"
+        ]
+    },
+    {
+        "name": "henceforward",
+        "trans": [
+            "adv. 从今以后,自此以后"
+        ]
+    },
+    {
+        "name": "distracted",
+        "trans": [
+            "adj. 心烦意乱的,慌张失措的,错乱的"
+        ]
+    },
+    {
+        "name": "grasping",
+        "trans": [
+            "adj. 贪婪的；紧紧抓住的; v. 抓紧，抓牢；理解，领会<br>"
+        ]
+    },
+    {
+        "name": "headphones",
+        "trans": [
+            "n. 头戴式耳机"
+        ]
+    },
+    {
+        "name": "enormous",
+        "trans": [
+            "adj. 巨大的, 极大的, 庞大的副 词:   enormously <br>"
+        ]
+    },
+    {
+        "name": "chap",
+        "trans": [
+            "n. 小伙子；家伙；龟裂; vt. 使皲裂; vi. 皲裂<br><br>时 态:   chapped, chapping, chaps  <br>"
+        ]
+    },
+    {
+        "name": "awkward",
+        "trans": [
+            "adj. 笨拙的；尴尬的；棘手的；不合适的<br>副 词:   awkwardly <br>名 词:   awkwardness <br>"
+        ]
+    },
+    {
+        "name": "disturb",
+        "trans": [
+            "vt. 打扰；妨碍；弄乱；使不安；使恼怒; vi. 打扰；妨碍<br><br>时 态:   disturbed, disturbing, disturbs  <br>名 词:   disturber ..."
+        ]
+    },
+    {
+        "name": "whilst",
+        "trans": [
+            "conj. 时时,同时"
+        ]
+    },
+    {
+        "name": "awards",
+        "trans": [
+            "n. 奖项；判决；奖赏; v. 判给；授予<br>"
+        ]
+    },
+    {
+        "name": "glory",
+        "trans": [
+            "n. 光荣，荣誉；赞颂; vi. 自豪，骄傲；狂喜<br>"
+        ]
+    },
+    {
+        "name": "whereas",
+        "trans": [
+            "conj. 但是, 而"
+        ]
+    },
+    {
+        "name": "dismiss",
+        "trans": [
+            "vt. 让...离开；开除；解散；解雇; vi. 解散<br><br>时 态:   dismissed, dismissing, dismisses  <br>形容词:   dismissible <br>..."
+        ]
+    },
+    {
+        "name": "indiscreet",
+        "trans": [
+            "adj. 不慎重的,轻率的; 不明智的,不警觉的<br>副 词:   indiscreetly <br>"
+        ]
+    },
+    {
+        "name": "verdict",
+        "trans": [
+            "n. 裁决, 裁定; 决定, 意见"
+        ]
+    },
+    {
+        "name": "temper",
+        "trans": [
+            "n. 脾气；回火；性情；倾向; vt. 调和；锻炼；使缓和；使回火; vi. 回火；调和<br><br>时 态:   tempered, tempering, tempers  <br>名 词:   t..."
+        ]
+    },
+    {
+        "name": "relatively",
+        "trans": [
+            "adv. 相对地，比较而言；相当; 相对来说；相比较而言"
+        ]
+    },
+    {
+        "name": "accredited",
+        "trans": [
+            "adj. 可接受的,可信任的,公认的,质量合格的"
+        ]
+    },
+    {
+        "name": "indefinitely",
+        "trans": [
+            "adv. 无限期地"
+        ]
+    },
+    {
+        "name": "nowhere",
+        "trans": [
+            "adv. 无处；任何地方都不；毫无结果; n. 无处；任何地方；无名之地; adj. 不存在的；毫无结果的；不知名的<br>"
+        ]
+    },
+    {
+        "name": "antiques",
+        "trans": [
+            "n. 古玩，古董"
+        ]
+    },
+    {
+        "name": "nevertheless",
+        "trans": [
+            "adv. 仍然, 然而, 不过; conj. 尽管如此, 然而"
+        ]
+    },
+    {
+        "name": "incidentally",
+        "trans": [
+            "adv. 顺便提一句; 偶然地, 不经意地"
+        ]
+    },
+    {
+        "name": "thrust",
+        "trans": [
+            "vt. & vi. 猛推, 猛塞; 刺, 戳<br>时 态:   thrust, thrusting, thrusts  <br>名 词:   thruster <br>形容词:   thrustful <br>"
+        ]
+    },
+    {
+        "name": "enormously",
+        "trans": [
+            "adv. 巨大地,庞大地"
+        ]
+    },
+    {
+        "name": "miracles",
+        "trans": [
+            "n. 神迹；奇迹"
+        ]
+    },
+    {
+        "name": "spitting",
+        "trans": [
+            "n. 分散"
+        ]
+    },
+    {
+        "name": "splendid",
+        "trans": [
+            "adj. 辉煌的；极好的；灿烂的；杰出的<br>副 词:   splendidly <br>"
+        ]
+    },
+    {
+        "name": "establish",
+        "trans": [
+            "vt. 建立, 成立; 安置; 确定, 证实<br>时 态:   established, establishing, establishes  <br>"
+        ]
+    },
+    {
+        "name": "firmly",
+        "trans": [
+            "adv. 坚固地;稳固地; 坚定地;坚决地"
+        ]
+    },
+    {
+        "name": "mistaken",
+        "trans": [
+            "adj. 弄错的;理解错误的; 错误的<br>副 词:   mistakenly <br>"
+        ]
+    },
+    {
+        "name": "incredibly",
+        "trans": [
+            "adv. 难以置信地；很，极为"
+        ]
+    },
+    {
+        "name": "deny",
+        "trans": [
+            "vt. 否认知情; 拒绝<br>时 态:   denied, denying, denies  <br>"
+        ]
+    },
+    {
+        "name": "ramps",
+        "trans": [
+            "n. 斜坡；坡道; v. 横冲直撞；敲诈勒索<br>"
+        ]
+    },
+    {
+        "name": "injury",
+        "trans": [
+            "n. 伤害，损害；受伤处"
+        ]
+    },
+    {
+        "name": "entertainment",
+        "trans": [
+            "n. 款待, 请客; 娱乐, 文娱节目, 表演会"
+        ]
+    },
+    {
+        "name": "gorgeous",
+        "trans": [
+            "adj. 极好的, 称心的; 非常漂亮的, 华美的<br>副 词:   gorgeously <br>"
+        ]
+    },
+    {
+        "name": "terrific",
+        "trans": [
+            "adj. 极大的, 非常的; 极好的，了不起的, 非常棒的, 非常漂亮的; 可怕的, 恐怖的, 骇人的<br>副 词:   terrifically <br>"
+        ]
+    },
+    {
+        "name": "pregnancy",
+        "trans": [
+            "n. 怀孕; 妊娠"
+        ]
+    }
+]

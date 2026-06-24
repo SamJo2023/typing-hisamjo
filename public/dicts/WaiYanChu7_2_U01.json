@@ -1,0 +1,370 @@
+[
+  {
+    "name": "chocolate",
+    "usphone": "'tʃɒklɪt",
+    "ukphone": "'tʃɒklɪt",
+    "trans": [
+      "n. 巧克力，朱古力"
+    ]
+  },
+  {
+    "name": "factory",
+    "usphone": "'fæktəri",
+    "ukphone": "'fæktəri",
+    "trans": [
+      "n. 工厂，制造厂"
+    ]
+  },
+  {
+    "name": "exciting",
+    "usphone": "ɪk'saɪtɪŋ",
+    "ukphone": "ɪk'saɪtɪŋ",
+    "trans": [
+      "adj. 令人兴奋的；使人激动的；刺激的"
+    ]
+  },
+  {
+    "name": "magical",
+    "usphone": "'mædʒɪkəl",
+    "ukphone": "'mædʒɪkəl",
+    "trans": [
+      "adj. 奇异的，美妙的，迷人的"
+    ]
+  },
+  {
+    "name": "town",
+    "usphone": "taʊn",
+    "ukphone": "taʊn",
+    "trans": [
+      "n. 镇，城镇，市镇"
+    ]
+  },
+  {
+    "name": "poor",
+    "usphone": "pɔː",
+    "ukphone": "pɔː",
+    "trans": [
+      "adj. 贫穷的，贫困的"
+    ]
+  },
+  {
+    "name": "watery",
+    "usphone": "'wɔːtəri",
+    "ukphone": "'wɔːtəri",
+    "trans": [
+      "adj. (食物)稀薄的，含水太多的；(饮料)味淡的"
+    ]
+  },
+  {
+    "name": "cabbage",
+    "usphone": "'kæbɪdʒ",
+    "ukphone": "'kæbɪdʒ",
+    "trans": [
+      "n. 卷心菜，洋白菜，甘蓝"
+    ]
+  },
+  {
+    "name": "freezing",
+    "usphone": "'friːzɪŋ",
+    "ukphone": "'friːzɪŋ",
+    "trans": [
+      "adj. 极冷的，严寒的"
+    ]
+  },
+  {
+    "name": "become",
+    "usphone": "bɪ'kʌm",
+    "ukphone": "bɪ'kʌm",
+    "trans": [
+      "v. 变成，变得"
+    ]
+  },
+  {
+    "name": "touch",
+    "usphone": "tʌtʃ",
+    "ukphone": "tʌtʃ",
+    "trans": [
+      "v. 感动，触动，打动"
+    ]
+  },
+  {
+    "name": "sunless",
+    "usphone": "'sʌnləs",
+    "ukphone": "'sʌnləs",
+    "trans": [
+      "adj. 无阳(日)光的"
+    ]
+  },
+  {
+    "name": "reason",
+    "usphone": "'riːzən",
+    "ukphone": "'riːzən",
+    "trans": [
+      "n. 原因，理由"
+    ]
+  },
+  {
+    "name": "everything",
+    "usphone": "'evriθɪŋ",
+    "ukphone": "'evriθɪŋ",
+    "trans": [
+      "pron. 每件事物；所有事物"
+    ]
+  },
+  {
+    "name": "rich",
+    "usphone": "rɪtʃ",
+    "ukphone": "rɪtʃ",
+    "trans": [
+      "adj. 有钱的，富有的"
+    ]
+  },
+  {
+    "name": "chess",
+    "usphone": "tʃes",
+    "ukphone": "tʃes",
+    "trans": [
+      "n. 国际象棋"
+    ]
+  },
+  {
+    "name": "bath",
+    "usphone": "bɑːθ",
+    "ukphone": "bɑːθ",
+    "trans": [
+      "v. 给……洗澡"
+    ]
+  },
+  {
+    "name": "basket",
+    "usphone": "'bɑːskɪt",
+    "ukphone": "'bɑːskɪt",
+    "trans": [
+      "n. 篮子；篓子；筐子"
+    ]
+  },
+  {
+    "name": "princess",
+    "usphone": "prɪn'ses",
+    "ukphone": "prɪn'ses",
+    "trans": [
+      "n. 公主"
+    ]
+  },
+  {
+    "name": "example",
+    "usphone": "ɪɡzɑːmpəl",
+    "ukphone": "ɪɡzɑːmpəl",
+    "trans": [
+      "n. 例子"
+    ]
+  },
+  {
+    "name": "experience",
+    "usphone": "ɪkˈspɪəriəns",
+    "ukphone": "ɪkˈspɪəriəns",
+    "trans": [
+      "n. 经验；经历"
+    ]
+  },
+  {
+    "name": "believe",
+    "usphone": "bɪˈliːv",
+    "ukphone": "bɪˈliːv",
+    "trans": [
+      "v. 认为"
+    ]
+  },
+  {
+    "name": "survey",
+    "usphone": "ˈsɜːrˌveɪ",
+    "ukphone": "ˈsɜːrˌveɪ",
+    "trans": [
+      "n. 调查"
+    ]
+  },
+  {
+    "name": "instruction",
+    "usphone": "ɪnˈstrʌkʃən",
+    "ukphone": "ɪnˈstrʌkʃən",
+    "trans": [
+      "n. 命令，指示"
+    ]
+  },
+  {
+    "name": "empty",
+    "usphone": "ˈempti",
+    "ukphone": "ˈempti",
+    "trans": [
+      "adj. 空的"
+    ]
+  },
+  {
+    "name": "happen",
+    "usphone": "ˈhæpən",
+    "ukphone": "ˈhæpən",
+    "trans": [
+      "v. 发生"
+    ]
+  },
+  {
+    "name": "presentation",
+    "usphone": "ˌprezənˈteɪʃən",
+    "ukphone": "ˌprezənˈteɪʃən",
+    "trans": [
+      "n. 报告"
+    ]
+  },
+  {
+    "name": "hat",
+    "usphone": "hæt",
+    "ukphone": "hæt",
+    "trans": [
+      "n. 帽子"
+    ]
+  },
+  {
+    "name": "blow",
+    "usphone": "bləʊ",
+    "ukphone": "bləʊ",
+    "trans": [
+      "v. 吹动；刮动"
+    ]
+  },
+  {
+    "name": "wave",
+    "usphone": "weɪv",
+    "ukphone": "weɪv",
+    "trans": [
+      "v. 挥动，摆动（某物）；（某物）上下起伏，左右摇晃"
+    ]
+  },
+  {
+    "name": "voice",
+    "usphone": "voɪs",
+    "ukphone": "voɪs",
+    "trans": [
+      "n. 说话声，嗓音；发声能力"
+    ]
+  },
+  {
+    "name": "himself",
+    "usphone": "hɪmˈself",
+    "ukphone": "hɪmˈself",
+    "trans": [
+      "pron. 他自己"
+    ]
+  },
+  {
+    "name": "shame",
+    "usphone": "ʃeɪm",
+    "ukphone": "ʃeɪm",
+    "trans": [
+      "n. 羞愧，羞耻，惭愧"
+    ]
+  },
+  {
+    "name": "finally",
+    "usphone": "ˈfaɪnəl-i",
+    "ukphone": "ˈfaɪnəl-i",
+    "trans": [
+      "adv. 最后，终于"
+    ]
+  },
+  {
+    "name": "barber",
+    "usphone": "ˈbɑːbə",
+    "ukphone": "ˈbɑːbə",
+    "trans": [
+      "n. 男理发师"
+    ]
+  },
+  {
+    "name": "fall",
+    "usphone": "fɔːl",
+    "ukphone": "fɔːl",
+    "trans": [
+      "v. 落下，降落，跌落"
+    ]
+  },
+  {
+    "name": "shoulder",
+    "usphone": "ˈʃʊʊldə",
+    "ukphone": "ˈʃʊʊldə",
+    "trans": [
+      "n. 肩膀"
+    ]
+  },
+  {
+    "name": "customer",
+    "usphone": "ˈkʌstəmə",
+    "ukphone": "ˈkʌstəmə",
+    "trans": [
+      "n. 顾客，客户"
+    ]
+  },
+  {
+    "name": "surprised",
+    "usphone": "səˈpraɪzd",
+    "ukphone": "səˈpraɪzd",
+    "trans": [
+      "adj. 吃惊的，惊奇的，惊讶的，诧异的"
+    ]
+  },
+  {
+    "name": "scissors",
+    "usphone": "ˈsɪzəz",
+    "ukphone": "ˈsɪzəz",
+    "trans": [
+      "n. 剪刀"
+    ]
+  },
+  {
+    "name": "office",
+    "usphone": "ˈɒfɪs",
+    "ukphone": "ˈɒfɪs",
+    "trans": [
+      "n. 办公楼，办事处，公司"
+    ]
+  },
+  {
+    "name": "post office",
+    "usphone": "",
+    "ukphone": "",
+    "trans": [
+      "邮政局"
+    ]
+  },
+  {
+    "name": "receive",
+    "usphone": "rɪˈsiːv",
+    "ukphone": "rɪˈsiːv",
+    "trans": [
+      "v. 得到，收到"
+    ]
+  },
+  {
+    "name": "cancer",
+    "usphone": "ˈkænsə",
+    "ukphone": "ˈkænsə",
+    "trans": [
+      "n. 癌（症）"
+    ]
+  },
+  {
+    "name": "wig",
+    "usphone": "wɪg",
+    "ukphone": "wɪg",
+    "trans": [
+      "n. 假发"
+    ]
+  },
+  {
+    "name": "smart",
+    "usphone": "smɑːt",
+    "ukphone": "smɑːt",
+    "trans": [
+      "adj. 聪颖的，机灵的；明智的"
+    ]
+  }
+]

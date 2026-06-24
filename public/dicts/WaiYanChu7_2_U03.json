@@ -1,0 +1,396 @@
+[
+  {
+    "name": "delicious",
+    "usphone": "dɪˈlɪʃəs",
+    "ukphone": "dɪˈlɪʃəs",
+    "trans": [
+      "adj. 令人愉快的； 美味的"
+    ]
+  },
+  {
+    "name": "taste",
+    "usphone": "teɪst",
+    "ukphone": "teɪst",
+    "trans": [
+      "n. 味道",
+      "v. 有……的味道"
+    ]
+  },
+  {
+    "name": "beef",
+    "usphone": "biːf",
+    "ukphone": "biːf",
+    "trans": [
+      "n. 牛肉"
+    ]
+  },
+  {
+    "name": "carrot",
+    "usphone": "ˈkærət",
+    "ukphone": "ˈkærət",
+    "trans": [
+      "n. 胡萝卜"
+    ]
+  },
+  {
+    "name": "mutton",
+    "usphone": "ˈmʌtn",
+    "ukphone": "ˈmʌtn",
+    "trans": [
+      "n. 羊肉"
+    ]
+  },
+  {
+    "name": "fat",
+    "usphone": "fæt",
+    "ukphone": "fæt",
+    "trans": [
+      "adj. 肥胖的",
+      "n. 脂肪"
+    ]
+  },
+  {
+    "name": "hen",
+    "usphone": "hen",
+    "ukphone": "hen",
+    "trans": [
+      "n. 母鸡"
+    ]
+  },
+  {
+    "name": "pot",
+    "usphone": "pot",
+    "ukphone": "pot",
+    "trans": [
+      "n. (通常为金属制成的圆而深的) 锅"
+    ]
+  },
+  {
+    "name": "onion",
+    "usphone": "'ʌnʃən",
+    "ukphone": "'ʌnʃən",
+    "trans": [
+      "n. 洋葱(头)"
+    ]
+  },
+  {
+    "name": "pancake",
+    "usphone": "'pænkeɪk",
+    "ukphone": "'pænkeɪk",
+    "trans": [
+      "n. 薄煎(烤, 烙) 饼"
+    ]
+  },
+  {
+    "name": "porridge",
+    "usphone": "'pɒrɪdʒ",
+    "ukphone": "'pɒrɪdʒ",
+    "trans": [
+      "n. 粥"
+    ]
+  },
+  {
+    "name": "plain",
+    "usphone": "pleɪn",
+    "ukphone": "pleɪn",
+    "trans": [
+      "adj. 无装饰的, 简单的, 朴素的, 单纯的"
+    ]
+  },
+  {
+    "name": "menu",
+    "usphone": "'menjuː",
+    "ukphone": "'menjuː",
+    "trans": [
+      "n. (尤指餐馆的) 菜单"
+    ]
+  },
+  {
+    "name": "medicine",
+    "usphone": "'medsən",
+    "ukphone": "'medsən",
+    "trans": [
+      "n. 药, 药物 (尤指口服的药水)"
+    ]
+  },
+  {
+    "name": "pill",
+    "usphone": "pɪl",
+    "ukphone": "pɪl",
+    "trans": [
+      "n. 药丸, 药片"
+    ]
+  },
+  {
+    "name": "remain",
+    "usphone": "rɪ'mem",
+    "ukphone": "rɪ'mem",
+    "trans": [
+      "v. 继续, 依然(保持某种状态)"
+    ]
+  },
+  {
+    "name": "sandwich",
+    "usphone": "'sænwɪdʒ",
+    "ukphone": "'sænwɪdʒ",
+    "trans": [
+      "n. 三明治, 夹心面包"
+    ]
+  },
+  {
+    "name": "pie",
+    "usphone": "paɪ",
+    "ukphone": "paɪ",
+    "trans": [
+      "n. 水果馅饼, 派"
+    ]
+  },
+  {
+    "name": "pepper",
+    "usphone": "'pepə",
+    "ukphone": "'pepə",
+    "trans": [
+      "n. 胡椒粉"
+    ]
+  },
+  {
+    "name": "slice",
+    "usphone": "slaɪs",
+    "ukphone": "slaɪs",
+    "trans": [
+      "n. 片, 薄片, 切片"
+    ]
+  },
+  {
+    "name": "beat",
+    "usphone": "biːt",
+    "ukphone": "biːt",
+    "trans": [
+      "v. 搅拌, 搅打"
+    ]
+  },
+  {
+    "name": "salt",
+    "usphone": "sɔːlt",
+    "ukphone": "sɔːlt",
+    "trans": [
+      "n. 盐, 食盐"
+    ]
+  },
+  {
+    "name": "oil",
+    "usphone": "ɔɪl",
+    "ukphone": "ɔɪl",
+    "trans": [
+      "n. 植物油, 动物油"
+    ]
+  },
+  {
+    "name": "pan",
+    "usphone": "pæn",
+    "ukphone": "pæn",
+    "trans": [
+      "n. (长柄有盖的) 锅, 平底锅"
+    ]
+  },
+  {
+    "name": "mixture",
+    "usphone": "'mɪkstʃə",
+    "ukphone": "'mɪkstʃə",
+    "trans": [
+      "n. (尤指烹饪中的) 混合液，混合料"
+    ]
+  },
+  {
+    "name": "stir",
+    "usphone": "stɜː",
+    "ukphone": "stɜː",
+    "trans": [
+      "v. 搅，搅拌，搅动"
+    ]
+  },
+  {
+    "name": "plate",
+    "usphone": "pleɪt",
+    "ukphone": "pleɪt",
+    "trans": [
+      "n. 盘，碟"
+    ]
+  },
+  {
+    "name": "firm",
+    "usphone": "fɜːm",
+    "ukphone": "fɜːm",
+    "trans": [
+      "adj. 结实的，坚实的"
+    ]
+  },
+  {
+    "name": "recipe",
+    "usphone": "'resəpi",
+    "ukphone": "'resəpi",
+    "trans": [
+      "n. 烹饪法；食谱"
+    ]
+  },
+  {
+    "name": "ingredient",
+    "usphone": "ɪn'ɡriːdiənt",
+    "ukphone": "ɪn'ɡriːdiənt",
+    "trans": [
+      "n. (烹调用的) 成分，食材"
+    ]
+  },
+  {
+    "name": "diet",
+    "usphone": "'daɪət",
+    "ukphone": "'daɪət",
+    "trans": [
+      "n. 日常饮食，日常食物"
+    ]
+  },
+  {
+    "name": "salad",
+    "usphone": "'sæləd",
+    "ukphone": "'sæləd",
+    "trans": [
+      "n. 蔬菜沙拉"
+    ]
+  },
+  {
+    "name": "hamburger",
+    "usphone": "'hæmbɜːɡə",
+    "ukphone": "'hæmbɜːɡə",
+    "trans": [
+      "n. 汉堡包"
+    ]
+  },
+  {
+    "name": "snack",
+    "usphone": "snæk",
+    "ukphone": "snæk",
+    "trans": [
+      "n. (正餐以外的) 小吃，点心"
+    ]
+  },
+  {
+    "name": "chip",
+    "usphone": "tʃɪp",
+    "ukphone": "tʃɪp",
+    "trans": [
+      "n. 炸马铃薯条"
+    ]
+  },
+  {
+    "name": "dangerous",
+    "usphone": "'deɪndʒərəs",
+    "ukphone": "'deɪndʒərəs",
+    "trans": [
+      "adj. 危险的，有危害的"
+    ]
+  },
+  {
+    "name": "border",
+    "usphone": "'bɔːdə",
+    "ukphone": "'bɔːdə",
+    "trans": [
+      "n. 边界；边境"
+    ]
+  },
+  {
+    "name": "Western",
+    "usphone": "'westən",
+    "ukphone": "'westən",
+    "trans": [
+      "adj. (观念或方式) 西方的，欧美的"
+    ]
+  },
+  {
+    "name": "dessert",
+    "usphone": "dɪ'zɜːt",
+    "ukphone": "dɪ'zɜːt",
+    "trans": [
+      "n. (饭后的) 甜点，甜食，甜品"
+    ]
+  },
+  {
+    "name": "dynasty",
+    "usphone": "'dɪnəsti",
+    "ukphone": "'dɪnəsti",
+    "trans": [
+      "n. 朝代"
+    ]
+  },
+  {
+    "name": "store",
+    "usphone": "stoː",
+    "ukphone": "stoː",
+    "trans": [
+      "v. 贮藏，贮存，积蓄"
+    ]
+  },
+  {
+    "name": "folk",
+    "usphone": "fəʊk",
+    "ukphone": "fəʊk",
+    "trans": [
+      "adj. 民间的，民俗的"
+    ]
+  },
+  {
+    "name": "tale",
+    "usphone": "teɪl",
+    "ukphone": "teɪl",
+    "trans": [
+      "n. 故事"
+    ]
+  },
+  {
+    "name": "emperor",
+    "usphone": "'empərə",
+    "ukphone": "'empərə",
+    "trans": [
+      "n. 皇帝"
+    ]
+  },
+  {
+    "name": "stomach",
+    "usphone": "'stʌmək",
+    "ukphone": "'stʌmək",
+    "trans": [
+      "n. 胃"
+    ]
+  },
+  {
+    "name": "Iranian",
+    "usphone": "ɪ'reɪniən",
+    "ukphone": "ɪ'reɪniən",
+    "trans": [
+      "n. 伊朗人"
+    ]
+  },
+  {
+    "name": "flat",
+    "usphone": "flaet",
+    "ukphone": "flaet",
+    "trans": [
+      "adj. 平的，平坦的"
+    ]
+  },
+  {
+    "name": "twin",
+    "usphone": "twin",
+    "ukphone": "twin",
+    "trans": [
+      "adj. 双胞胎之一的"
+    ]
+  },
+  {
+    "name": "bridge",
+    "usphone": "brɪdʒ",
+    "ukphone": "brɪdʒ",
+    "trans": [
+      "n. (事物之间的)桥梁， 纽带；桥"
+    ]
+  }
+]

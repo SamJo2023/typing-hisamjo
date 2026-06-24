@@ -1,0 +1,410 @@
+[
+  {
+    "name": "airport",
+    "usphone": "ˈeəpɔːt",
+    "ukphone": "ˈeəpɔːt",
+    "trans": [
+      "n. 机场，航空站（港）"
+    ]
+  },
+  {
+    "name": "burn",
+    "usphone": "bɜːn",
+    "ukphone": "bɜːn",
+    "trans": [
+      "v.（使）（身体部位）灼痛， （使）火辣辣地痛"
+    ]
+  },
+  {
+    "name": "expect",
+    "usphone": "ɪkˈspekt",
+    "ukphone": "ɪkˈspekt",
+    "trans": [
+      "v. 预料，预期， 预计"
+    ]
+  },
+  {
+    "name": "deep",
+    "usphone": "diːp",
+    "ukphone": "diːp",
+    "trans": [
+      "adj.（呼吸或叹息） 深深的"
+    ]
+  },
+  {
+    "name": "lemon",
+    "usphone": "ˈlemən",
+    "ukphone": "ˈlemən",
+    "trans": [
+      "n. 柠檬"
+    ]
+  },
+  {
+    "name": "reply",
+    "usphone": "rɪˈplaɪ",
+    "ukphone": "rɪˈplaɪ",
+    "trans": [
+      "v. 回答，答复"
+    ]
+  },
+  {
+    "name": "mouthful",
+    "usphone": "ˈmaʊθfʊl",
+    "ukphone": "ˈmaʊθfʊl",
+    "trans": [
+      "n.（食物或 饮料的）一口，一满口"
+    ]
+  },
+  {
+    "name": "surprisingly",
+    "usphone": "səˈpraɪzɪŋli",
+    "ukphone": "səˈpraɪzɪŋli",
+    "trans": [
+      "adv. 惊人地， 使人吃惊地，出人意料地"
+    ]
+  },
+  {
+    "name": "mask",
+    "usphone": "mæsk",
+    "ukphone": "mæsk",
+    "trans": [
+      "n. 假面具，假面"
+    ]
+  },
+  {
+    "name": "normal",
+    "usphone": "ˈnɔːməl",
+    "ukphone": "ˈnɔːməl",
+    "trans": [
+      "adj. 正常的"
+    ]
+  },
+  {
+    "name": "ancient",
+    "usphone": "ˈeɪnʃənt",
+    "ukphone": "ˈeɪnʃənt",
+    "trans": [
+      "adj. 古代的"
+    ]
+  },
+  {
+    "name": "further",
+    "usphone": "ˈfɜːðər",
+    "ukphone": "ˈfɜːðər",
+    "trans": [
+      "adv. 更远"
+    ]
+  },
+  {
+    "name": "trip",
+    "usphone": "trɪp",
+    "ukphone": "trɪp",
+    "trans": [
+      "n. 旅游；旅行，出行"
+    ]
+  },
+  {
+    "name": "general",
+    "usphone": "'dʒenərəl",
+    "ukphone": "'dʒenərəl",
+    "trans": [
+      "adj. 大体的，大致的"
+    ]
+  },
+  {
+    "name": "in general",
+    "usphone": "",
+    "ukphone": "",
+    "trans": [
+      "通常，一般情况下；普遍地，总的说来"
+    ]
+  },
+  {
+    "name": "curious",
+    "usphone": "'kjuəriəs",
+    "ukphone": "'kjuəriəs",
+    "trans": [
+      "adj. 好奇的，好打听的"
+    ]
+  },
+  {
+    "name": "local",
+    "usphone": "'ləʊkəl",
+    "ukphone": "'ləʊkəl",
+    "trans": [
+      "adj. 地方性的，当（本）地的"
+    ]
+  },
+  {
+    "name": "places of interest",
+    "usphone": "",
+    "ukphone": "",
+    "trans": [
+      "名胜"
+    ]
+  },
+  {
+    "name": "hotel",
+    "usphone": "həʊ'tel",
+    "ukphone": "həʊ'tel",
+    "trans": [
+      "n. 宾馆，酒店"
+    ]
+  },
+  {
+    "name": "comfortable",
+    "usphone": "'kʌmfəbl",
+    "ukphone": "'kʌmfəbl",
+    "trans": [
+      "adj. 舒适的，令人舒服的"
+    ]
+  },
+  {
+    "name": "other",
+    "usphone": "'ʌðə",
+    "ukphone": "'ʌðə",
+    "trans": [
+      "adj. 另外的，其他的"
+    ]
+  },
+  {
+    "name": "waterfall",
+    "usphone": "'wɔːtəfɔːl",
+    "ukphone": "'wɔːtəfɔːl",
+    "trans": [
+      "n. 瀑布"
+    ]
+  },
+  {
+    "name": "powerful",
+    "usphone": "'paʊəfəl",
+    "ukphone": "'paʊəfəl",
+    "trans": [
+      "adj. 猛烈的，有力的"
+    ]
+  },
+  {
+    "name": "thunder",
+    "usphone": "'θʌndə",
+    "ukphone": "'θʌndə",
+    "trans": [
+      "n. 雷声"
+    ]
+  },
+  {
+    "name": "painting",
+    "usphone": "'peɪntɪŋ",
+    "ukphone": "'peɪntɪŋ",
+    "trans": [
+      "n. 绘画（作品）"
+    ]
+  },
+  {
+    "name": "roller coaster",
+    "usphone": "",
+    "ukphone": "",
+    "trans": [
+      "过山车，云霄飞车"
+    ]
+  },
+  {
+    "name": "huge",
+    "usphone": "hjuːdʒ",
+    "ukphone": "hjuːdʒ",
+    "trans": [
+      "adj. 巨大的，庞大的；极大量的"
+    ]
+  },
+  {
+    "name": "myself",
+    "usphone": "maɪ'self",
+    "ukphone": "maɪ'self",
+    "trans": [
+      "pron. 我自己"
+    ]
+  },
+  {
+    "name": "ant",
+    "usphone": "ænt",
+    "ukphone": "ænt",
+    "trans": [
+      "n. 蚂蚁"
+    ]
+  },
+  {
+    "name": "beauty",
+    "usphone": "'bjuːti",
+    "ukphone": "'bjuːti",
+    "trans": [
+      "n. 美，美丽，漂亮"
+    ]
+  },
+  {
+    "name": "accept",
+    "usphone": "ək'sept",
+    "ukphone": "ək'sept",
+    "trans": [
+      "v. 接受；同意做"
+    ]
+  },
+  {
+    "name": "award",
+    "usphone": "ə'wɔːd",
+    "ukphone": "ə'wɔːd",
+    "trans": [
+      "n. 奖，奖赏；奖品；奖金"
+    ]
+  },
+  {
+    "name": "understand",
+    "usphone": "ʌndəˈstænd",
+    "ukphone": "ʌndəˈstænd",
+    "trans": [
+      "v. 了解， 知道"
+    ]
+  },
+  {
+    "name": "traffic",
+    "usphone": "ˈtræfik",
+    "ukphone": "ˈtræfik",
+    "trans": [
+      "n. 路上行驶的车辆， 交通"
+    ]
+  },
+  {
+    "name": "unexplored",
+    "usphone": "ʌnɪkˈsplɔːd",
+    "ukphone": "ʌnɪkˈsplɔːd",
+    "trans": [
+      "adj. (地方) 未曾探索的，未经勘察的"
+    ]
+  },
+  {
+    "name": "seriously",
+    "usphone": "ˈsɪəriəsli",
+    "ukphone": "ˈsɪəriəsli",
+    "trans": [
+      "adv. 严重地， 非常"
+    ]
+  },
+  {
+    "name": "end",
+    "usphone": "end",
+    "ukphone": "end",
+    "trans": [
+      "v. 使结束，使停止"
+    ]
+  },
+  {
+    "name": "spend",
+    "usphone": "spend",
+    "ukphone": "spend",
+    "trans": [
+      "v. 度过，花 (时间)"
+    ]
+  },
+  {
+    "name": "dream",
+    "usphone": "driːm",
+    "ukphone": "driːm",
+    "trans": [
+      "v. 梦想，希望"
+    ]
+  },
+  {
+    "name": "achieve",
+    "usphone": "əˈtʃiːv",
+    "ukphone": "əˈtʃiːv",
+    "trans": [
+      "v. 实现；(尤指经过 努力 ) 取得，达到"
+    ]
+  },
+  {
+    "name": "geographical",
+    "usphone": "ˌdʒiːəˈɡræfɪkəl",
+    "ukphone": "ˌdʒiːəˈɡræfɪkəl",
+    "trans": [
+      "adj. 地理的；地理 (学) 的"
+    ]
+  },
+  {
+    "name": "discovery",
+    "usphone": "dɪˈskʌvəri",
+    "ukphone": "dɪˈskʌvəri",
+    "trans": [
+      "n. 被发现的 事实 (事物)"
+    ]
+  },
+  {
+    "name": "peak",
+    "usphone": "piːk",
+    "ukphone": "piːk",
+    "trans": [
+      "n. 山顶，山峰；山，山岳"
+    ]
+  },
+  {
+    "name": "truth",
+    "usphone": "truːθ",
+    "ukphone": "truːθ",
+    "trans": [
+      "n. 事实，真相，实情"
+    ]
+  },
+  {
+    "name": "climb",
+    "usphone": "klaɪm",
+    "ukphone": "klaɪm",
+    "trans": [
+      "v. 爬 (山)，登 (山)"
+    ]
+  },
+  {
+    "name": "discover",
+    "usphone": "dɪˈskʌvə",
+    "ukphone": "dɪˈskʌvə",
+    "trans": [
+      "v. 发现，找到"
+    ]
+  },
+  {
+    "name": "view",
+    "usphone": "vjuː",
+    "ukphone": "vjuː",
+    "trans": [
+      "n. 视野"
+    ]
+  },
+  {
+    "name": "record",
+    "usphone": "rɪˈkɔːd",
+    "ukphone": "rɪˈkɔːd",
+    "trans": [
+      "v. 记录"
+    ]
+  },
+  {
+    "name": "description",
+    "usphone": "dɪˈskrɪpʃən",
+    "ukphone": "dɪˈskrɪpʃən",
+    "trans": [
+      "n. 描述， 描写，叙述"
+    ]
+  },
+  {
+    "name": "look forward to",
+    "usphone": "",
+    "ukphone": "",
+    "trans": [
+      "（兴奋地）期待，盼望"
+    ]
+  },
+  {
+    "name": "set out",
+    "usphone": "",
+    "ukphone": "",
+    "trans": [
+      "动身踏上"
+    ]
+  }
+]
