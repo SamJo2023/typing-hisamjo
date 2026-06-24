@@ -95,6 +95,7 @@ Mixpanel event helpers (`useMixPanelWordLogUploader`, `useMixPanelChapterLogUplo
 6. On chapter finish, `useSaveChapterRecord()` writes a `ChapterRecord` to Dexie and the `useMixPanelChapterLogUploader` fires.
 
 Hotkeys (`react-hotkeys-hook`):
+
 - `Tab` (hold) — temporarily reveal the word/translation.
 - `Ctrl+J` — play current word pronunciation.
 - `Ctrl+Shift+ArrowLeft/Right` — jump to prev/next word.

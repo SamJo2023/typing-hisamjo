@@ -98,9 +98,7 @@ function parseEntries(line) {
 
   if (ipas.length === 0) {
     // Try pattern: "phrase pos. meaning <page>"
-    const posMatch = line.match(
-      /^(.+?)\s+((?:adj|adv|n|v|pron|prep|conj|art|num|interj|aux)\.)\s*(.+?)\s+\d+\s*$/i,
-    )
+    const posMatch = line.match(/^(.+?)\s+((?:adj|adv|n|v|pron|prep|conj|art|num|interj|aux)\.)\s*(.+?)\s+\d+\s*$/i)
     if (posMatch) {
       return [
         {
@@ -145,7 +143,10 @@ function parseEntries(line) {
       const cutAt = nextNameMatch ? nextIpa.start - nextNameMatch[0].length : nextIpa.start
       afterIpa = line.slice(ipa.end, cutAt).trim()
     } else {
-      afterIpa = line.slice(ipa.end).replace(/\s+\d+\s*$/, '').trim()
+      afterIpa = line
+        .slice(ipa.end)
+        .replace(/\s+\d+\s*$/, '')
+        .trim()
     }
 
     entries.push({ name, usphone: ipa.ipa, ukphone: ipa.ipa, trans: [afterIpa] })

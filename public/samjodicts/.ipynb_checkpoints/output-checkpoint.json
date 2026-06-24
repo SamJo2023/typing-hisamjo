@@ -1,122 +1,86 @@
 [
-    {
-        "name": "involved",
-        "trans": [
-            "adj. 卷入的；有关的；复杂的; v. 涉及；使参与；包含<br>"
-        ]
-    },
-    {
-        "name": "mortal",
-        "trans": [
-            "adj. 不能永生的; 终将死亡的; 导致死亡的; 致命的; 非常危急的; 至死方休的; 不共戴天的; n. 人; 凡人; 普通人<br><br>副 词:   mortally <br>"
-        ]
-    },
-    {
-        "name": "frizzy",
-        "trans": [
-            "adj. 卷曲的比较级:   frizzier, frizziest  <br>"
-        ]
-    },
-    {
-        "name": "apparently",
-        "trans": [
-            "adv. 显然地; 表面上,似乎"
-        ]
-    },
-    {
-        "name": "naughty",
-        "trans": [
-            "adj. 顽皮的；不听话的比较级:   naughtier，naughtiest  <br>副 词:   naughtily <br>"
-        ]
-    },
-    {
-        "name": "sloshed",
-        "trans": [
-            "adj. 喝醉的；醉的; v. 搅动；痛饮；艰难行进；发出溅水声<br>"
-        ]
-    },
-    {
-        "name": "lamb",
-        "trans": [
-            "n. 羔羊, 小羊; 羔羊肉; 像羔羊般柔顺的人<br><br>Lamb拉姆时 态:   lambed, lambing, lambs  <br>"
-        ]
-    },
-    {
-        "name": "inedible",
-        "trans": [
-            "adj. 不能吃的<br>名 词:   inedibility <br>"
-        ]
-    },
-    {
-        "name": "incident",
-        "trans": [
-            "n. 事件，事变；插曲; adj. 易发生的，伴随而来的；附带的；入射的<br>"
-        ]
-    },
-    {
-        "name": "minuscule",
-        "trans": [
-            "n. 小写字；草写小字; adj. 用草写小字写的；极小的<br><br>形容词:   minuscular <br>"
-        ]
-    },
-    {
-        "name": "disaster",
-        "trans": [
-            "n. 不幸；灾难，灾祸"
-        ]
-    },
-    {
-        "name": "casually",
-        "trans": [
-            "adv. 偶然地;无意地; 未经考虑地；漫不经心地; 若无其事地"
-        ]
-    },
-    {
-        "name": "Indiana",
-        "trans": [
-            "n. 印第安纳州"
-        ]
-    },
-    {
-        "name": "fancied",
-        "trans": [
-            "adj. 空想的,虚构的,被特别爱好的"
-        ]
-    },
-    {
-        "name": "await",
-        "trans": [
-            "vt. 等候，等待；期待<br>时 态:   awaited, awaiting, awaits  <br>"
-        ]
-    },
-    {
-        "name": "guilty",
-        "trans": [
-            "adj. 有罪的；内疚的<br>比较级:   guiltier, guiltiest  <br>副 词:   guiltily <br>名 词:   guiltiness <br>"
-        ]
-    },
-    {
-        "name": "magnificent",
-        "trans": [
-            "adj. 壮丽的, 伟大的, 华丽的, 高贵的副 词:   magnificently <br>"
-        ]
-    },
-    {
-        "name": "thrilling",
-        "trans": [
-            "adj. 令人兴奋的;毛骨悚然的; 颤动的;震颤的; 刺骨的"
-        ]
-    },
-    {
-        "name": "plot",
-        "trans": [
-            "n. 故事情节; 计划，密谋; 小块地皮; vt. 把…分成小块；划分; 绘制；标出; vt. & vi. 密谋<br>时 态:   plotted，plotting，plots  <br>"
-        ]
-    },
-    {
-        "name": "nuclear",
-        "trans": [
-            "adj. 原子能的；中心的；细胞核的；原子核的"
-        ]
-    }
+  {
+    "name": "involved",
+    "trans": ["adj. 卷入的；有关的；复杂的; v. 涉及；使参与；包含<br>"]
+  },
+  {
+    "name": "mortal",
+    "trans": [
+      "adj. 不能永生的; 终将死亡的; 导致死亡的; 致命的; 非常危急的; 至死方休的; 不共戴天的; n. 人; 凡人; 普通人<br><br>副 词:   mortally <br>"
+    ]
+  },
+  {
+    "name": "frizzy",
+    "trans": ["adj. 卷曲的比较级:   frizzier, frizziest  <br>"]
+  },
+  {
+    "name": "apparently",
+    "trans": ["adv. 显然地; 表面上,似乎"]
+  },
+  {
+    "name": "naughty",
+    "trans": ["adj. 顽皮的；不听话的比较级:   naughtier，naughtiest  <br>副 词:   naughtily <br>"]
+  },
+  {
+    "name": "sloshed",
+    "trans": ["adj. 喝醉的；醉的; v. 搅动；痛饮；艰难行进；发出溅水声<br>"]
+  },
+  {
+    "name": "lamb",
+    "trans": ["n. 羔羊, 小羊; 羔羊肉; 像羔羊般柔顺的人<br><br>Lamb拉姆时 态:   lambed, lambing, lambs  <br>"]
+  },
+  {
+    "name": "inedible",
+    "trans": ["adj. 不能吃的<br>名 词:   inedibility <br>"]
+  },
+  {
+    "name": "incident",
+    "trans": ["n. 事件，事变；插曲; adj. 易发生的，伴随而来的；附带的；入射的<br>"]
+  },
+  {
+    "name": "minuscule",
+    "trans": ["n. 小写字；草写小字; adj. 用草写小字写的；极小的<br><br>形容词:   minuscular <br>"]
+  },
+  {
+    "name": "disaster",
+    "trans": ["n. 不幸；灾难，灾祸"]
+  },
+  {
+    "name": "casually",
+    "trans": ["adv. 偶然地;无意地; 未经考虑地；漫不经心地; 若无其事地"]
+  },
+  {
+    "name": "Indiana",
+    "trans": ["n. 印第安纳州"]
+  },
+  {
+    "name": "fancied",
+    "trans": ["adj. 空想的,虚构的,被特别爱好的"]
+  },
+  {
+    "name": "await",
+    "trans": ["vt. 等候，等待；期待<br>时 态:   awaited, awaiting, awaits  <br>"]
+  },
+  {
+    "name": "guilty",
+    "trans": ["adj. 有罪的；内疚的<br>比较级:   guiltier, guiltiest  <br>副 词:   guiltily <br>名 词:   guiltiness <br>"]
+  },
+  {
+    "name": "magnificent",
+    "trans": ["adj. 壮丽的, 伟大的, 华丽的, 高贵的副 词:   magnificently <br>"]
+  },
+  {
+    "name": "thrilling",
+    "trans": ["adj. 令人兴奋的;毛骨悚然的; 颤动的;震颤的; 刺骨的"]
+  },
+  {
+    "name": "plot",
+    "trans": [
+      "n. 故事情节; 计划，密谋; 小块地皮; vt. 把…分成小块；划分; 绘制；标出; vt. & vi. 密谋<br>时 态:   plotted，plotting，plots  <br>"
+    ]
+  },
+  {
+    "name": "nuclear",
+    "trans": ["adj. 原子能的；中心的；细胞核的；原子核的"]
+  }
 ]
